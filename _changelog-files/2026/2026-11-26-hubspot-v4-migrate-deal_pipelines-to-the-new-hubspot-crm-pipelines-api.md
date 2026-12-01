@@ -10,4 +10,4 @@ pull-request: "https://github.com/singer-io/tap-hubspot/pull/312"
 ---
 {{ site.data.changelog.metadata.single-integration | flatify }}
 
-We've improved our {{ this-connection.display_name }} (v{{ this-connection.this-version }}) integration to migrate deal_pipelines to the new HubSpot CRM Pipelines API.
+We've improved our {{ this-connection.display_name }} (v{{ this-connection.this-version }}) integration to migrate the `deal_pipelines` stream to the new HubSpot CRM Pipelines API.
