@@ -1,5 +1,5 @@
 ---
-name: changelog-review
+name: Review-stitchdata-changelog
 description: "Review and improve new Stitch changelog entries added in the latest commit. Use when: checking changelog updates for consistency with previous entries and verifying that each entry corresponds to existing documentation."
 tools: ['edit', 'search', 'search/usages', 'read/problems', 'githubRepo']
 ---
