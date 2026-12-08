@@ -1,5 +1,5 @@
 ---
-title: "Pipedrive (v2): shuffle streams for currently syncing"
+title: "Pipedrive (v2): Shuffle streams for currently syncing"
 content-type: "changelog-entry"
 date: 2026-12-04
 entry-type: improvement
