@@ -13,10 +13,10 @@
 # -------------------------- #
 
 title: MailChimp (v1)
-permalink: /integrations/saas/mailchimp
+permalink: /integrations/saas/mailchimp/v1
 keywords: mailchimp, integration, schema, etl mailchimp, mailchimp etl, mailchimp schema
 layout: singer
-# input: false
+input: false
 
 key: "mailchimp-setup"
 
