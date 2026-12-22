@@ -1,5 +1,5 @@
 ---
-title: "Workday RaaS (v1): nested objects include unknown fields not in schema"
+title: "Workday RaaS (v1): Nested objects include unknown fields not in schema"
 content-type: "changelog-entry"
 date: 2026-12-16
 entry-type: improvement
