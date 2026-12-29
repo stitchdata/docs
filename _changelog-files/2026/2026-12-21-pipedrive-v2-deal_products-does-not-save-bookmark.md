@@ -1,5 +1,5 @@
 ---
-title: "Pipedrive (v2): deal_products does not save bookmark"
+title: "Pipedrive (v2): Fix deal_products bookmark saving"
 content-type: "changelog-entry"
 date: 2026-12-21
 entry-type: improvement
@@ -10,4 +10,4 @@ pull-request: "https://github.com/singer-io/tap-pipedrive/pull/165"
 ---
 {{ site.data.changelog.metadata.single-integration | flatify }}
 
-We've improved our {{ this-connection.display_name }} (v{{ this-connection.this-version }}) integration to deal_products does not save bookmark.
+We've fixed an issue that prevented the `deal_products` stream from saving its bookmark.
